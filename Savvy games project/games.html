@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savvy Games Group - Clean Slanted</title>
+    <!-- Fonts -->
+    <link href="../dist/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght=600&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght=500;700&display=swap" />
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              rubik: ['Rubik', 'sans-serif'],
+              montserrat: ['Montserrat', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#0b0a14] text-white antialiased min-h-screen overflow-x-hidden">
+
+    <!-- Main Wrapper (Maksimal Lebar Desain 1440px) -->
+    <div class="max-w-[1440px] mx-auto px-6 relative pb-24 box-border select-none">
+      
+      <!-- ========================================================= -->
+      <!-- NAVBAR / HEADER UTAMA                                     -->
+      <!-- ========================================================= -->
+      <header class="w-full h-24 flex items-center justify-between sticky top-0 z-50 bg-[#0b0a14]/90 backdrop-blur-md border-b border-white/5 px-4 mt-2">
+        <!-- Logo -->
+        <img src="img/savvy-logo-default.svg" 
+     alt="Savvy Logo" 
+     class="w-[103px] h-[34px] object-contain">
+        
+        <!-- Navbar Menunya -->
+        <nav class="hidden lg:flex items-center gap-8 font-rubik text-[14px] font-bold tracking-wide">
+          <a class="hover:text-[#ff4677] transition-colors duration-200" href="./Aboutus.html">ABOUT US</a>
+          <a class="text-[#ff4677]" href="./games.html">GAMES</a>
+          <a class="hover:text-[#ff4677] transition-colors duration-200" href="#">ESPORTS</a>
+          <a class="hover:text-[#ff4677] transition-colors duration-200" href="#">KSA ECOSYSTEM</a>
+          <a class="hover:text-[#ff4677] transition-colors duration-200" href="#">OUR PEOPLE</a>
+          <a class="hover:text-[#ff4677] transition-colors duration-200" href="#">GOVERNANCE</a>
+          <a class="hover:text-[#ff4677] transition-colors duration-200" href="#">MEDIA CENTER</a>
+        </nav>
+        
+        <!-- Right Controls -->
+        <div class="flex items-center gap-4">
+          <!-- Language Selector -->
+          <div class="relative w-[92px] h-[36px] bg-[#1c1b2b] flex items-center justify-between px-4 cursor-pointer border border-white/10 hover:border-[#ff4677]/50 transition-all [clip-path:polygon(0_0,100%_0,85%_100%,0_100%)]">
+    <span class="font-sans text-[11px] font-bold pr-2">En</span>
+    
+    <!-- Ikon Panah Bawah diubah menjadi tag <img> -->
+    <img src="img/chevron-down.svg" 
+         alt="Dropdown Arrow" 
+         class="w-[12px] h-[12px] object-contain">
+</div>
+
+          <!-- Contact Us (Miring Khas Savvy) -->
+          <button class="relative group h-[42px] px-6 flex items-center justify-center gap-3 bg-[#11101e] border border-[#ff4677] shadow-[0_0_15px_rgba(255,70,119,0.2)] hover:shadow-[0_0_25px_rgba(255,70,119,0.5)] transition-all duration-300 [clip-path:polygon(12px_0,100%_0,calc(100%-12px)_100%,0_100%)]">
+            <div class="absolute inset-0 bg-[#f53763] translate-y-full group-hover:translate-y-0 transition-transform duration-300 z-0"></div>
+            <span class="relative font-rubik text-[12px] font-bold tracking-widest z-10 text-white transition-colors duration-300">CONTACT US</span>
+            <div class="relative w-[14px] h-[14px] bg-no-repeat bg-center bg-cover z-10 brightness-200"></div>
+          </button>
+        </div>
+      </header>
+
+      <!-- ========================================================= -->
+      <!-- HERO BANNER SECTION                                       -->
+      <!-- ========================================================= -->
+      <!-- ========================================================= -->
+<main class="relative mt-12 w-full font-sans">
+    
+    <!-- Giant Stroke Text Backing (GAMES) -->
+    <div class="absolute -top-16 right-0 text-[120px] md:text-[170px] font-black tracking-[-8px] text-transparent [-webkit-text-stroke:2px_#93336b] opacity-20 select-none z-0 pointer-events-none uppercase">
+        GAMES
+    </div>
+
+    <!-- KONTAINER UTAMA: Memastikan layout pas di tengah seperti navbar -->
+    <div class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 relative z-10">
+        
+        <!-- Grid Container Utama Banner Hero -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <!-- Left Badge Decorator (Ubah Jadi img src) -->
+            <div class="lg:col-span-3 flex justify-center lg:justify-start">
+                <img src="img/Battle-Angel.webp" 
+                     alt="Badge Decorator" 
+                     class="w-[240px] h-[280px] object-contain filter drop-shadow-[0_0_20px_rgba(255,70,119,0.15)]">
+            </div>
+
+            <!-- Main Banner Miring (Sudah Diperbaiki tanpa typo tag penutup) -->
+            <div class="lg:col-span-9 w-full h-[460px] relative p-[2px] bg-gradient-to-r from-[#ff4677] to-[#93336b] [clip-path:polygon(40px_0,100%_0,100%_calc(100%-40px),calc(100%-40px)_100%,0_100%,0_40px)]">
+                <div class="w-full h-full bg-[#0b0a14] overflow-hidden relative [clip-path:polygon(39px_0,100%_0,100%_calc(100%-39px),calc(100%-39px)_100%,0_100%,0_39px)]">
+                    
+                    <!-- Tag <img> Murni Showcase Gambar -->
+                    <img src="img/Savvy_Games-Games-Header-Image-min.webp" 
+                         alt="Showcase Banner" 
+                         class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                         
+                    <!-- Lapisan gradasi gelap -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0b0a14]/60 via-transparent to-transparent pointer-events-none"></div>
+                </div>
+            </div>
+            
+        </div> <!-- Penutup Grid Banner Utama -->
+
+        <!-- Section Label -->
+        <div class="mt-12 pl-4 border-l-2 border-[#ff4677]">
+            <span class="block text-[13px] font-bold text-white/50 tracking-widest">// GAMES</span>
+            <span class="block text-[13px] font-bold text-[#ff4677] tracking-widest uppercase mt-1">GAMES</span>
+        </div>
+
+        <!-- Informasi Teks Komitmen -->
+        <div class="mt-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-8">
+                <h1 class="text-3xl md:text-5xl font-extrabold leading-[1.1] text-white tracking-tight uppercase">
+                    SAVVY IS COMMITTED TO DRIVING LONG-TERM GROWTH AND INNOVATION IN THE GAMES INDUSTRY.
+                </h1>
+            </div>
+            <div class="lg:col-span-4 lg:pl-6 pt-2">
+                <p class="text-[15px] font-medium leading-relaxed text-gray-400 tracking-wide">
+                    Through Scopely and Steer Studios we strive to create fun, innovative games across all platforms.
+                </p>
+            </div>
+        </div>
+
+    </div> <!-- Penutup Kontainer Utama -->
+</main>
+      <!-- ========================================================= -->
+      <!-- EXPLORE SCOPELY SECTION                                   -->
+      <!-- ========================================================= -->
+      <div class="w-full mt-24 py-16 box-border bg-[#0b0a14] text-white font-rubik border-t border-white/5">
+        
+        <!-- Label Sub-Halaman -->
+        <span class="block text-[13px] font-bold text-[#ff4677] tracking-widest uppercase">// GAMES</span>
+        
+        <!-- Judul Besar Halaman & Deskripsi Atas -->
+        <div class="flex flex-col lg:flex-row justify-between items-start gap-6 mt-8">
+          <h1 class="text-5xl md:text-[80px] lg:text-[100px] font-bold leading-[0.95] tracking-tight uppercase max-w-3xl">
+            EXPLORE<br class="hidden md:inline"/> SCOPELY
+          </h1>
+          <p class="text-sm md:text-[16px] font-normal text-gray-400 leading-relaxed max-w-xl lg:mt-12">
+            Explore Scopely's official website to discover their full portfolio of award-winning games across different platforms, including MONOPOLY GO!, Stumble Guys, Star Trek™ Fleet Command, and many more.
+          </p>
+        </div>
+
+        <!-- Grid Konten Utama Seksyen Games -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mt-16 items-start">
+          
+          <!-- --- KOLOM KIRI: DETAIL INFORMASI TEKS & LOGO --- -->
+          <div class="lg:col-span-4 flex flex-col gap-6 lg:sticky lg:top-24">
+            
+            <!-- Tombol Visit Scopely -->
+            <button class="relative group w-[220px] h-[48px] bg-[#11101e] border border-[#ff4677] overflow-hidden shadow-[0_0_15px_rgba(255,70,119,0.15)] hover:shadow-[0_0_25px_rgba(255,70,119,0.4)] transition-all duration-300 [clip-path:polygon(12px_0,100%_0,calc(100%-12px)_100%,0_100%)]">
+              <div class="absolute inset-0 bg-[#f53763] translate-y-full group-hover:translate-y-0 transition-transform duration-300 z-0"></div>
+              <span class="relative text-[13px] font-bold tracking-widest z-10 text-white">VISIT SCOPELY</span>
+            </button>
+
+            <!-- Ringkasan Gameplay -->
+            <h3 class="font-inter text-xl md:text-2xl font-semibold text-white leading-snug tracking-tight mt-4">
+              A fun, fast-paced take on the classic Monopoly experience with interactive multiplayer modes.
+            </h3>
+
+            <!-- Deskripsi Panjang Pencapaian Rekor -->
+            <p class="font-inter text-sm md:text-[16px] font-semibold text-gray-400 leading-relaxed">
+              Developed and published by Scopely, MONOPOLY GO! is the #1 mobile game launch of all time and continues to be one of the most popular mobile games in the world.
+            </p>
+
+            <!-- Logo Monopoly Go! (Di bawah tulisan miring persis seperti image_7651ee.jpg) -->
+          <!-- Logo Monopoly Go! (Tegak Lurus di Bawah Tulisan) -->
+<div class="mt-6 flex justify-start">
+  <img class="w-[190px] h-auto object-contain filter drop-shadow-[0_4px_10px_rgba(0,0,0,0.5)]" 
+       src="img/monopoly-go-logo.webp" 
+       alt="Monopoly Go Logo" />
+</div>
+
+          </div>
+
+          <!-- --- KOLOM KANAN: PANEL DISPLAY GAMBER SEJAJAR (1:1) --- -->
+          <!-- Diatur menggunakan items-stretch agar tinggi kontainer iPhone & Foto kanan sama tinggi -->
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch bg-gradient-to-br from-white/5 to-transparent p-8 rounded-2xl border border-white/5">
+            
+            <!-- Gambar 1: Mockup iPhone Preview -->
+            <div class="flex justify-center items-center w-full">
+              <img class="w-full max-w-[340px] h-auto object-cover rounded-xl shadow-2xl transition-transform duration-500 hover:scale-[1.02]" 
+                   src="img/Savvy_Games-Monopoly_Go_-Gameplay.webp" 
+                   alt="iPhone Gameplay Preview" />
+            </div>
+
+            <!-- Gambar 2: Bingkai Artwork Monopoly Kanan (Tinggi sama dengan iPhone + Potongan Miring Bawah) -->
+            <div class="flex justify-center items-center w-full">
+              <div class="w-full max-w-[340px] md:max-w-none h-full min-h-[460px] md:min-h-0 overflow-hidden relative transition-transform duration-500 hover:scale-[1.02] [clip-path:polygon(0_0,100%_0,100%_calc(100%-30px),calc(100%-30px)_100%,0_100%)]">
+                <img class="w-full h-full object-cover rounded-xl" 
+                     src="img/Savvy_Games-Monopoly_Go_-Image-min-min.webp" 
+                     alt="Monopoly Big Artwork Frame" />
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Footer Data Seksyen -->
+        <div class="mt-16 pt-8 border-t border-white/5">
+          <span class="font-inter text-sm md:text-[16px] font-semibold tracking-widest text-[#ff4677] uppercase block border-l-2 border-[#ff4677] pl-4">
+            | OVER 150M DOWNLOADS GLOBALLY
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="relative w-full max-w-[1538px] mx-auto overflow-hidden p-6 font-rubik">
+  
+  <img src="img/MONOPOLY_GO_image.webp" alt="Hero" class="absolute w-[961px] h-[687px] top-[81px] left-[45px] object-cover rounded-[10px]">
+
+  <div class="flex flex-col gap-6 ml-[1041px]">
+    
+    <div class="relative flex flex-col pt-4">
+      <div class="flex items-center gap-4">
+        <img src="img/Monopoly_small-min.webp" alt="Monopoly" class="w-[83px] h-[120px] object-cover rounded-[10px]">
+        <div class="flex flex-col">
+          <span class="text-[14px] font-medium text-white/60 tracking-tighter">SCOPELY</span>
+          <span class="text-[20px] font-bold text-white">MONOPOLY GO!</span>
+          <a href="https://www.scopely.com/en/games/monopoly-go" class="text-[14px] font-bold text-[#ff2d55] mt-2">VIEW</a>
+        </div>
+      </div>
+      <div class="w-[475px] h-[1px] bg-white/10 mt-4"></div>
+    </div>
+
+    <div class="relative flex flex-col pt-4">
+      <div class="flex items-center gap-4">
+        <img src="img/Stumble_guys-min.webp" alt="Stumble Guys" class="w-[83px] h-[120px] object-cover rounded-[10px]">
+        <div class="flex flex-col">
+          <span class="text-[14px] font-medium text-white/60 tracking-tighter">SCOPELY</span>
+          <span class="text-[20px] font-bold text-white">STUMBLE GUYS</span>
+          <a href="https://www.scopely.com/en/games/stumble-guys" class="text-[14px] font-bold text-[#ff2d55] mt-2">VIEW</a>
+        </div>
+      </div>
+      <div class="w-[475px] h-[1px] bg-white/10 mt-4"></div>
+    </div>
+
+    <div class="relative flex flex-col pt-4">
+      <div class="flex items-center gap-4">
+        <img src="img/Startrek_small-min.webp" alt="Star Trek" class="w-[83px] h-[119px] object-cover rounded-[10px]">
+        <div class="flex flex-col">
+          <span class="text-[14px] font-medium text-white/60 tracking-tighter">SCOPELY</span>
+          <span class="text-[20px] font-bold text-white">STAR TREK™ FLEET COMMAND</span>
+          <a href="https://www.scopely.com/en/games/star-trek-fleet-command" class="text-[14px] font-bold text-[#ff2d55] mt-2">VIEW</a>
+        </div>
+      </div>
+      <div class="w-[475px] h-[1px] bg-white/10 mt-4"></div>
+    </div>
+
+    <div class="relative flex flex-col pt-4">
+      <div class="flex items-center gap-4">
+        <img src="img/WWE_small-min__1_.webp" alt="WWE" class="w-[83px] h-[119px] object-cover rounded-[10px]">
+        <div class="flex flex-col">
+          <span class="text-[14px] font-medium text-white/60 tracking-tighter">SCOPELY</span>
+          <span class="text-[20px] font-bold text-white">WWE CHAMPIONS</span>
+          <a href="https://www.scopely.com/en/games/wwe-champions" class="text-[14px] font-bold text-[#ff2d55] mt-2">VIEW</a>
+        </div>
+      </div>
+      <div class="w-[475px] h-[1px] bg-white/10 mt-4"></div>
+    </div>
+
+    <div class="relative flex flex-col pt-4">
+      <div class="flex items-center gap-4">
+        <img src="img/Bingo_small-min.webp" alt="Bingo Bash" class="w-[84px] h-[120px] object-cover rounded-[10px]">
+        <div class="flex flex-col">
+          <span class="text-[14px] font-medium text-white/60 tracking-tighter">SCOPELY</span>
+          <span class="text-[20px] font-bold text-white">BINGO BASH</span>
+          <a href="https://www.scopely.com/en/games/bingo-bash" class="text-[14px] font-bold text-[#ff2d55] mt-2">VIEW</a>
+        </div>
+      </div>
+      <div class="w-[475px] h-[1px] bg-white/10 mt-4"></div>
+    </div>
+  </div>
+</div>
+<section id="games" class="w-full bg-[#0b0a15] text-white antialiased py-24 select-none font-sans">
+    <div class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+        
+        <span class="block text-[#ff4677] text-xs md:text-sm font-black tracking-widest uppercase mb-6">// GAMES</span>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-16 md:mb-24">
+            <div class="lg:col-span-7">
+                <h2 class="text-5xl md:text-7xl lg:text-8xl xl:text-[95px] font-extrabold tracking-tighter uppercase leading-[0.95] text-white">
+                    EXPLORE STEER STUDIOS
+                </h2>
+            </div>
+            <div class="lg:col-span-5 space-y-6 lg:pt-4 lg:pl-12">
+                <p class="text-gray-400 text-sm md:text-base leading-relaxed font-normal tracking-wide">
+                    Savvy's Riyadh-based game development studio Steer Studios have launched their debut title, Grunt Rush, in April 2025.
+                </p>
+                
+                <div>
+                    <a href="https://www.steerstudios.com/" class="group relative inline-flex items-center gap-3 bg-transparent px-6 py-3 font-bold text-[11px] tracking-widest text-white uppercase transition-all duration-300 before:absolute before:inset-0 before:border before:border-[#e0318e] before:transition-all before:duration-300 hover:before:bg-[#e0318e]/10" 
+                       style="clip-path: polygon(0 0, 93% 0, 100% 30%, 100% 100%, 7% 100%, 0 70%);">
+                        
+                        <span>VISIT STEER STUDIOS</span>
+                        <img src="img/arrow-up.svg" alt="Arrow Icon" class="w-3.5 h-3.5 invert transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-7 grid grid-cols-12 gap-4 items-center relative">
+                <div class="col-span-7 rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="img/Savvy_games-Games-Grunt_Rush-Image.webp"
+                         alt="Grunt Rush Gameplay" 
+                         class="w-full h-auto object-cover transform hover:scale-105 transition duration-700">
+                </div>
+                <div class="col-span-5 rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="img/Savvy_games-Games-Grunt_Rush-Device.webp" 
+                         alt="Grunt Rush Character" 
+                         class="w-full h-auto object-cover transform hover:scale-105 transition duration-700">
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-6 lg:pl-12 flex flex-col justify-center">
+                <div class="w-40 h-auto self-start mb-2">
+                    <img src="img/Grunt-Rush_LOGO_Text_01-E.webp" 
+                         alt="Grunt Rush Badge" 
+                         class="w-full h-auto object-contain">
+                </div>
+                
+                <div class="space-y-4">
+                    <h3 class="text-xl md:text-2xl font-bold text-white tracking-tight leading-snug">
+                        Grunt Rush immerses players in tactical warfare where every decision holds weight.
+                    </h3>
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed font-normal">
+                        This mobile game is a free-to-play experience where you lead vast armies in thrilling offline battles by mastering the strategic balance between their troops and armoured vehicles to outsmart their opponents and secure victory.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+</div>
+
+<footer class="w-full bg-[#121121] text-white antialiased pt-16 pb-8 border-t border-white/5">
+    <div class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">      
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-12 border-b border-white/5">
+                
+            <div class="md:col-span-4 space-y-4">
+                <img src="img/savvy-logo-default.svg" 
+                     alt="Savvy logo putih" 
+                     class="w-[103px] h-[34px] object-contain">
+            </div>
+
+            <div class="md:col-span-5 grid grid-cols-2 gap-4">
+                <div class="space-y-3">
+                    <div class="text-xs font-bold tracking-widest text-gray-500 uppercase mb-2">Site Map</div>
+                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">Games</a></li>
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">Esports</a></li>
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">KSA Ecosystem</a></li>
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">Our People</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-3 pt-6">
+                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">Governance</a></li>
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">Media Center</a></li>
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">Sponsorships</a></li>
+                        <li><a href="#" class="hover:text-[#ff4677] transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="md:col-span-3 flex flex-col items-start md:items-end space-y-4">
+                <div class="text-xs font-bold tracking-widest text-gray-500 uppercase">Socials</div>
+                <div class="flex items-center gap-4">
+                    <a href="https://www.linkedin.com/authwall?trk=bf&trkInfo=AQGWDmchVZLt8AAAAZ6nKog4H4POzE4HJESZzTUQA1s0rZRSZ5U1WKnQ3fIX_snsceDPHWKTlH6oyMfHEgojolG0qllvMqteh9E-7eBPKAJbmew5X650UBP2DUrL-JHIoXtKpTo=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fsavvy-games-group%2F" target="_blank" class="block hover:opacity-80 transition-opacity">
+                        <img src="img/linkedin.png" alt="Social Icon 1" class="w-[21px] h-[21px] object-contain">
+                    </a>
+                    <a href="https://www.instagram.com/savvygamesgroup/" target="_blank" class="block hover:opacity-80 transition-opacity">
+                        <img src="img/instagram (1).svg" alt="Social Icon 2" class="w-[21px] h-[21px] object-contain">
+                    </a>
+                    <a href="https://x.com/SavvyGamesGroup" target="_blank" class="block hover:opacity-80 transition-opacity">
+                        <img src="img/Xtwit-removebg-preview.png" alt="Social Icon 3" class="w-[20px] h-[20px] object-contain">
+                    </a>
+                </div>
+            </div>
+
+        </div> <div class="w-full py-8 overflow-hidden select-none pointer-events-none flex justify-center">
+            <img src="img/savvy-logo-gradient.svg" 
+                 alt="Savvy logo merah besar" 
+                 class="w-full max-w-[1463px] h-auto object-contain mix-blend-color-dodge opacity-60 transition-opacity duration-500 hover:opacity-80">
+        </div>
+
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 pt-6 border-t border-white/5 text-[11px] font-medium text-gray-400">
+            <div>
+                &copy; 2026 Savvy Games Group. All rights reserved.
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="#" class="hover:text-white transition-colors">UK Tax Strategy</a>
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Whistleblowing</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    
+
+  </body>
+</html>
